@@ -1,0 +1,150 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Libookin Comments\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/libookin-comments\n"
+"POT-Creation-Date: 2024-02-15 12:00+0000\n"
+"PO-Revision-Date: 2024-02-15 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Your Opinion"
+msgstr "Votre avis"
+
+msgid "I loved it"
+msgstr "J'ai adoré"
+
+msgid "I enjoyed it"
+msgstr "J'ai apprécié"
+
+msgid "Not for me"
+msgstr "Pas pour moi"
+
+msgid "Record Voice Comment"
+msgstr "Enregistrer un commentaire vocal"
+
+msgid "Recording time limit: "
+msgstr "Temps d'enregistrement restant : "
+
+msgid "seconds"
+msgstr "secondes"
+
+msgid "Processing..."
+msgstr "Traitement en cours..."
+
+msgid "Listen"
+msgstr "Écouter"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Submit"
+msgstr "Envoyer"
+
+msgid "Voice comment"
+msgstr "Commentaire vocal"
+
+msgid "Your browser does not support the audio element."
+msgstr "Votre navigateur ne prend pas en charge l'élément audio."
+
+msgid "Report"
+msgstr "Signaler"
+
+msgid "Report Comment"
+msgstr "Signaler le commentaire"
+
+msgid "Select a reason"
+msgstr "Sélectionnez une raison"
+
+msgid "Inappropriate content"
+msgstr "Contenu inapproprié"
+
+msgid "Spam"
+msgstr "Spam"
+
+msgid "Questionable link"
+msgstr "Lien douteux"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Review Statistics"
+msgstr "Statistiques des avis"
+
+msgid "%d Review"
+msgid_plural "%d Reviews"
+msgstr[0] "%d Avis"
+msgstr[1] "%d Avis"
+
+msgid "Sort by:"
+msgstr "Trier par :"
+
+msgid "Newest"
+msgstr "Plus récents"
+
+msgid "Oldest"
+msgstr "Plus anciens"
+
+msgid "Most helpful"
+msgstr "Plus utiles"
+
+msgid "You must purchase this product to leave a comment."
+msgstr "Vous devez acheter ce produit pour laisser un commentaire."
+
+msgid "No voice comment file provided."
+msgstr "Aucun fichier de commentaire vocal fourni."
+
+msgid "Invalid request parameters."
+msgstr "Paramètres de requête invalides."
+
+msgid "Invalid audio file type."
+msgstr "Type de fichier audio invalide."
+
+msgid "Failed to save voice comment."
+msgstr "Échec de l'enregistrement du commentaire vocal."
+
+msgid "Failed to create comment."
+msgstr "Échec de la création du commentaire."
+
+msgid "Voice comment saved successfully."
+msgstr "Commentaire vocal enregistré avec succès."
+
+msgid "Invalid comment ID."
+msgstr "ID de commentaire invalide."
+
+msgid "You do not have permission to delete this comment."
+msgstr "Vous n'avez pas la permission de supprimer ce commentaire."
+
+msgid "Voice comment deleted successfully."
+msgstr "Commentaire vocal supprimé avec succès."
+
+msgid "You must be logged in to rate comments."
+msgstr "Vous devez être connecté pour évaluer les commentaires."
+
+msgid "You have already rated this comment."
+msgstr "Vous avez déjà évalué ce commentaire."
+
+msgid "Thank you for rating this comment."
+msgstr "Merci d'avoir évalué ce commentaire."
+
+msgid "Comment not found."
+msgstr "Commentaire introuvable."
+
+msgid "[%s] Comment Reported"
+msgstr "[%s] Commentaire signalé"
+
+msgid "A comment has been reported on %1$s\n\nComment by: %2$s\nContent: %3$s\nReport reason: %4$s\n\nView comment: %5$s"
+msgstr "Un commentaire a été signalé sur %1$s\n\nCommentaire par : %2$s\nContenu : %3$s\nRaison du signalement : %4$s\n\nVoir le commentaire : %5$s"
+
+msgid "Thank you for reporting this comment. We will review it shortly."
+msgstr "Merci d'avoir signalé ce commentaire. Nous l'examinerons prochainement."
+
+msgid "Only customers who have purchased %s can leave a review."
+msgstr "Seuls les clients ayant acheté %s peuvent laisser un avis."
+
+msgid "%1$s at %2$s"
+msgstr "%1$s à %2$s"

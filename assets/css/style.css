@@ -1,0 +1,573 @@
+/**
+ * TalkBack Voice Comments Plugin Styles
+ * 
+ * @package TalkBack_Voice_Comments
+ */
+
+/* Custom Review Section Layout */
+.custom-review-section {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.review-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.submitted-reviews {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Review Form Styles */
+.comment-form-sentiment {
+    margin-bottom: 20px;
+}
+
+.sentiment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.sentiment-options label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.sentiment-options input[type="radio"] {
+    margin: 0;
+}
+
+.sentiment-emoji {
+    font-size: 20px;
+}
+
+.custom-review-section #comment {
+    height: 200px;
+    margin-top: 10px;
+}
+
+.comment-form-external-link {
+    margin-top: 10px;
+}
+
+.word-count {
+    text-align: right;
+    font-size: 12px;    
+    color: #666;
+    margin-top: 5px;
+}
+
+/* Voice Comment Section */
+.voice-comment-button {
+    background: #007cba;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.voice-comment-button:hover {
+    background: #005a87;
+}
+
+.voice-recording-panel {
+    display: none;
+    margin-top: 15px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+.recording-status {
+    margin-bottom: 15px;
+}
+
+.recording-indicator {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ccc;
+    margin-right: 10px;
+}
+
+.recording-indicator.recording {
+    background: #ff4444 !important;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+.recording-timer {
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.recording-controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.recording-controls button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.recording-controls button:hover {
+    background: #f0f0f0;
+}
+
+.recording-controls button.button-primary {
+    background: #007cba;
+    color: white;
+    border-color: #007cba;
+}
+
+.recording-controls button.button-primary:hover {
+    background: #005a87;
+}
+
+.recording-controls button.button-secondary {
+    background: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+.recording-controls button.button-secondary:hover {
+    background: #c82333;
+}
+
+.recording-progress {
+    margin-top: 15px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #007cba, #005a87);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.audio-pitch-bars {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 2px;
+    padding: 2px;
+}
+
+.pitch-bar {
+    width: 3px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 1px;
+    transition: height 0.1s ease;
+}
+
+/* Comment Display Styles */
+.comment-item {
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #fff;
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.comment-author {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.comment-author strong {
+    color: #333;
+    font-size: 16px;
+}
+
+.comment-date {
+    color: #666;
+    font-size: 12px;
+}
+
+.comment-sentiment {
+    font-size: 14px;
+    color: #007cba;
+    font-weight: 500;
+}
+
+.comment-content {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.external-link {
+    margin-top: 10px;
+}
+
+.external-link a {
+    color: #007cba;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.external-link a:hover {
+    text-decoration: underline;
+}
+
+.voice-comment {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+.voice-comment audio {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.transcription {
+    margin-top: 10px;
+    padding: 10px;
+    background: #fff;
+    border-radius: 4px;
+    border-left: 3px solid #007cba;
+}
+
+.transcription strong {
+    color: #007cba;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.comment-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.report-comment {
+    background: #6c757d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.report-comment:hover {
+    background: #5a6268;
+}
+
+/* Sentiment Statistics */
+.sentiment-statistics {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.sentiment-statistics h4 {
+    margin: 0 0 15px 0;
+    color: #333;
+}
+
+.sentiment-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sentiment-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sentiment-label {
+    min-width: 120px;
+    font-size: 14px;
+    color: #333;
+}
+
+.bar-container {
+    flex: 1;
+    height: 20px;
+    background: #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #007cba, #005a87);
+    transition: width 0.3s ease;
+}
+
+.sentiment-count {
+    min-width: 40px;
+    text-align: right;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Pagination */
+.reviews-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 30px;
+}
+
+.reviews-pagination .page-numbers {
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #333;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+.reviews-pagination .page-numbers:hover {
+    background: #f0f0f0;
+}
+
+.reviews-pagination .page-numbers.current {
+    background: #007cba;
+    color: white;
+    border-color: #007cba;
+}
+
+/* Notices */
+.purchase-required-notice {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border-left: 4px solid #ffc107;
+}
+
+.already-reviewed-notice {
+    background: #e7f3ff;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border-left: 4px solid #007cba;
+}
+
+/* Comment Statistics */
+.comment-statistics {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.comment-statistics h3 {
+    margin: 0 0 15px 0;
+    color: #333;
+}
+
+.total-reviews {
+    font-size: 18px;
+    font-weight: bold;
+    color: #007cba;
+    margin-bottom: 20px;
+}
+
+.comment-sort {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.comment-sort label {
+    font-weight: 500;
+    color: #333;
+}
+
+.comment-sort-select {
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .custom-review-section {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .review-form,
+    .submitted-reviews {
+        min-width: auto;
+    }
+    
+    .comment-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .recording-controls {
+        flex-direction: column;
+    }
+    
+    .recording-controls button {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .sentiment-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .bar-container {
+        width: 100%;
+    }
+}
+
+/* Accessibility */
+.voice-comment-button:focus,
+.recording-controls button:focus,
+.report-comment:focus {
+    outline: 2px solid #007cba;
+    outline-offset: 2px;
+}
+
+.sentiment-options input[type="radio"]:focus + span {
+    outline: 2px solid #007cba;
+    outline-offset: 2px;
+}
+
+/* Loading States */
+.recording-controls button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.processing {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/* Error States */
+.error-message {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.success-message {
+    color: #28a745;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Voice Recording States */
+.recording-controls button.recording {
+    background: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+.recording-controls button.playing {
+    background: #28a745;
+    color: white;
+    border-color: #28a745;
+}
+
+/* Form Validation */
+.comment-form input:invalid,
+.comment-form textarea:invalid {
+    border-color: #dc3545;
+}
+
+.comment-form input:valid,
+.comment-form textarea:valid {
+    border-color: #28a745;
+}
+
+/* Word Count Indicator */
+.word-count.near-limit {
+    color: #ffc107;
+}
+
+.word-count.at-limit {
+    color: #dc3545;
+}
+
+/* Voice Recording Progress Animation */
+@keyframes recordingProgress {
+    0% { transform: scaleX(0); }
+    100% { transform: scaleX(1); }
+}
+
+.progress-fill.recording {
+    animation: recordingProgress 1s ease-out;
+}
+
+/* Audio Visualization */
+.audio-pitch-bars.recording .pitch-bar {
+    animation: audioVisualization 0.1s ease-in-out;
+}
+
+@keyframes audioVisualization {
+    0% { height: 2px; }
+    50% { height: 15px; }
+    100% { height: 2px; }
+}
